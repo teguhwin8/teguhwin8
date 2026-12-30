@@ -15,14 +15,14 @@ I build web apps and internal tools for businesses, and help agencies ship clien
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/rmyndharis/OpenWA/pull/2499"><img src="assets/openwa.png" alt="OpenWA contribution"></a>
+      <br><b><a href="https://github.com/rmyndharis/OpenWA/pull/2499">OpenWA</a></b>
+      <br>Open source contribution: saved contact name fix, merged and shipped in v0.43.1.
+    </td>
+    <td width="50%" valign="top">
       <a href="https://quranonline.teguhcoding.com"><img src="assets/quran.jpg" alt="Quran Online"></a>
       <br><b><a href="https://quranonline.teguhcoding.com">Quran Online</a></b>
       <br>Quran reader with audio recitation and AI Q&amp;A.
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/teguhwin8/freewa"><img src="assets/freewa.svg" alt="FreeWA"></a>
-      <br><b><a href="https://github.com/teguhwin8/freewa">FreeWA</a></b>
-      <br>Self-hosted WhatsApp gateway with a message queue.
     </td>
   </tr>
   <tr>
